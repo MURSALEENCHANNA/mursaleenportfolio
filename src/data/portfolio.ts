@@ -55,7 +55,7 @@ export const skillGroups: SkillGroup[] = [
   {
     id: 'frontend',
     title: 'Frontend',
-    copy: 'Interfaces that feel fast, fluid and considered — from first pixel to final interaction.',
+    copy: 'Interfaces that feel fast, fluid and considered, from first pixel to final interaction.',
     icon: Code2,
     skills: ['HTML5', 'CSS3', 'JavaScript', 'TypeScript', 'React.js', 'Next.js'],
     span: 'wide',
@@ -122,7 +122,7 @@ export const projects: Project[] = [
     title: 'Metro Mart',
     category: 'Retail · Point of Sale',
     description:
-      'A retail point-of-sale system built to make day-to-day store operations faster and more organized — from product selection through a clear, focused checkout flow.',
+      'A retail point-of-sale system built to make day-to-day store operations faster and more organized, from product selection through a clear, focused checkout flow.',
     features: ['Retail POS', 'Product catalogue', 'Checkout flow'],
     tech: ['React.js', 'Node.js', 'Express.js', 'MongoDB'],
     accent: '#FF7A1A',
@@ -135,7 +135,7 @@ export const projects: Project[] = [
     title: 'CampusBuzz',
     category: 'Community · Student Platform',
     description:
-      'A student community platform that brings campus life into one place — discover people, explore campus, keep up with events, message peers and get answers to questions.',
+      'A student community platform that brings campus life into one place, so students can discover people, explore campus, keep up with events, message peers and get answers to questions.',
     features: ['Student profiles', 'Campus exploration', 'Events', 'Messaging', 'Notifications', 'Q&A'],
     tech: ['Next.js', 'TypeScript', 'Supabase', 'Prisma'],
     accent: '#67C8FF',
@@ -169,7 +169,7 @@ export const experience = {
 export const education = {
   degree: 'BS Computer Science',
   university: 'Superior University Lahore',
-  period: '2024 – 2028',
+  period: '2024 to 2028',
   periodNote: 'Expected',
   semester: '5th Semester',
   cgpa: '3.6',

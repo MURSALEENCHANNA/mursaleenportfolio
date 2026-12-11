@@ -40,20 +40,6 @@ export function GsapEffects({ enabled }: GsapEffectsProps) {
           },
         })
       }
-
-      const portrait = document.querySelector('.hero__portrait-shell')
-      if (portrait) {
-        gsap.to(portrait, {
-          yPercent: -4,
-          ease: 'none',
-          scrollTrigger: {
-            trigger: '.hero',
-            start: 'top top',
-            end: 'bottom top',
-            scrub: 1,
-          },
-        })
-      }
     })
 
     const refresh = () => ScrollTrigger.refresh()

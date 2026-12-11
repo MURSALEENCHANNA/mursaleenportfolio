@@ -78,7 +78,7 @@ export function Contact() {
               </h2>
               <p className="contact__description">
                 Whether it&apos;s a product, a collaboration or a conversation about building
-                something meaningful on the web — my inbox is open.
+                something meaningful on the web, my inbox is open.
               </p>
 
               <div className="contact__email-row">

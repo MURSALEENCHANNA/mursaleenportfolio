@@ -1,9 +1,9 @@
 import { ArrowUpRight } from 'lucide-react'
 import { skillGroups, skillMarquee } from '../../data/portfolio'
-import { Marquee } from '../ui/Marquee'
 import { Reveal } from '../ui/Reveal'
 import { SectionHeading } from '../ui/SectionHeading'
 import { SpotlightCard } from '../ui/SpotlightCard'
+import { TechMarquee } from '../ui/TechMarquee'
 
 export function Skills() {
   return (
@@ -17,7 +17,7 @@ export function Skills() {
               The stack behind the <em>work</em>.
             </span>
           }
-          description="A practical, modern toolkit for turning ideas into full stack products — from the first component to the final deployment."
+          description="A practical, modern toolkit for turning ideas into full stack products, from the first component to the final deployment."
         />
 
         <div className="skills__grid">
@@ -62,7 +62,7 @@ export function Skills() {
       </div>
 
       <Reveal className="skills__marquee-wrap" y={18}>
-        <Marquee items={skillMarquee} speed={48} className="skills__marquee" />
+        <TechMarquee items={skillMarquee} speed={48} className="skills__marquee" />
       </Reveal>
     </section>
   )

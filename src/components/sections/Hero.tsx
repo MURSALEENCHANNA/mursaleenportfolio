@@ -1,5 +1,5 @@
-import { motion, useReducedMotion, type Variants } from 'framer-motion'
-import { ArrowDown, ArrowUpRight, MapPin, Sparkles } from 'lucide-react'
+import { motion, type Variants } from 'framer-motion'
+import { ArrowDown, ArrowUpRight, MapPin } from 'lucide-react'
 import { profile } from '../../data/portfolio'
 import { scrollToSection } from '../../lib/scroll'
 import { Magnetic } from '../ui/Magnetic'
@@ -27,8 +27,6 @@ const fadeVariants: Variants = {
 }
 
 export function Hero({ ready }: HeroProps) {
-  const reduceMotion = useReducedMotion()
-
   return (
     <section className="hero" id="home" aria-labelledby="hero-title">
       <div className="hero__grid" aria-hidden="true" />
@@ -108,14 +106,8 @@ export function Hero({ ready }: HeroProps) {
           </motion.div>
         </motion.div>
 
-        <motion.div
-          className="hero__visual"
-          initial={{ opacity: 0, scale: 0.96, y: 28 }}
-          animate={ready ? { opacity: 1, scale: 1, y: 0 } : { opacity: 0, scale: 0.96, y: 28 }}
-          transition={{ duration: reduceMotion ? 0.01 : 1, ease: [0.22, 1, 0.36, 1], delay: 0.25 }}
-        >
+        <div className="hero__visual">
           <div className="hero__portrait-shell">
-            <div className="portrait__back" aria-hidden="true" />
             <div className="portrait">
               <div className="portrait__frame">
                 <div className="portrait__image-wrap">
@@ -135,55 +127,12 @@ export function Hero({ ready }: HeroProps) {
                       <strong>Muhammad Mursaleen</strong>
                       <span>Full Stack Developer</span>
                     </div>
-                    <span className="portrait__badge">
-                      <span className="portrait__badge-dot" aria-hidden="true" />
-                      Layyah, PK
-                    </span>
                   </div>
                 </div>
               </div>
-
-              <div className="portrait__orbit" aria-hidden="true">
-                <svg viewBox="0 0 120 120" className="portrait__orbit-ring">
-                  <defs>
-                    <path
-                      id="orbit-path"
-                      d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0"
-                    />
-                  </defs>
-                  <text>
-                    <textPath href="#orbit-path" startOffset="0">
-                      FULL STACK DEVELOPER · BUILDING FOR THE WEB ·
-                    </textPath>
-                  </text>
-                </svg>
-                <span className="portrait__orbit-core">
-                  <Sparkles size={17} aria-hidden="true" />
-                </span>
-              </div>
-
-              <div className="float-chip float-chip--top">
-                <span className="float-chip__icon">
-                  <span>R</span>
-                </span>
-                <span>
-                  React &amp; Next.js
-                  <small>Frontend</small>
-                </span>
-              </div>
-
-              <div className="float-chip float-chip--bottom">
-                <span className="float-chip__icon float-chip__icon--alt">
-                  <span>CS</span>
-                </span>
-                <span>
-                  CS Student
-                  <small>5th Semester</small>
-                </span>
-              </div>
             </div>
           </div>
-        </motion.div>
+        </div>
       </div>
 
       <div className="hero__foot">
@@ -199,7 +148,7 @@ export function Hero({ ready }: HeroProps) {
             Scroll to explore
             <ArrowDown size={14} aria-hidden="true" />
           </button>
-          <span className="hero__foot-note">Portfolio — 2026</span>
+          <span className="hero__foot-note">Portfolio 2026</span>
           <span className="hero__foot-role">Full Stack Developer</span>
         </div>
       </div>

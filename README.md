@@ -1,4 +1,4 @@
-# Muhammad Mursaleen — Portfolio
+# Muhammad Mursaleen - Portfolio
 
 A dark, animated portfolio for **Muhammad Mursaleen**, Full Stack Developer and Computer Science student at Superior University Lahore.
 
@@ -15,10 +15,10 @@ npm run preview  # preview the production build
 
 ## What's inside
 
-- Animated hero with a supplied portrait, floating chips and an orbit badge
+- Animated hero with the supplied portrait in a clean, static frame (no floating chips or hover motion)
 - About, technical skills, experience, featured projects, education, interests and contact sections
 - Custom CSS/SVG project previews (no stock screenshots)
-- Scroll-driven reveals, text reveals, magnetic buttons, spotlight cards and a marquee
+- Scroll-driven reveals, text reveals, magnetic buttons, spotlight cards and a brand-logo skills marquee
 - Smooth scrolling with Lenis, respecting `prefers-reduced-motion`
 - Responsive layouts down to small phones, with a full-screen mobile menu
 - SEO metadata, Open Graph tags, a Person JSON-LD block and `robots.txt`

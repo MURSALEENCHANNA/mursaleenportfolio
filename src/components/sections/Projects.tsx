@@ -20,7 +20,7 @@ export function Projects() {
               Projects built to solve <em>real problems</em>.
             </span>
           }
-          description="Three full stack builds, each focused on a different corner of the web — commerce, community and management."
+          description="Three full stack builds, each focused on a different corner of the web: commerce, community and management."
         />
 
         <div className="projects__list">

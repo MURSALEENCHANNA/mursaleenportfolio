@@ -64,7 +64,7 @@ export function Preloader({ onFinish }: PreloaderProps) {
             <span className="preloader__monogram">m</span>
             Mursaleen
           </span>
-          <span className="preloader__edition">Portfolio — 2026</span>
+          <span className="preloader__edition">Portfolio 2026</span>
         </div>
 
         <div className="preloader__center">
