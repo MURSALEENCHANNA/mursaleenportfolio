@@ -17,22 +17,27 @@ import {
   SiTypescript,
 } from 'react-icons/si'
 
-const logoMap: Record<string, ReactNode> = {
-  HTML5: <SiHtml5 />,
-  CSS3: <SiCss />,
-  JavaScript: <SiJavascript />,
-  TypeScript: <SiTypescript />,
-  'React.js': <SiReact />,
-  'Next.js': <SiNextdotjs />,
-  'Node.js': <SiNodedotjs />,
-  'Express.js': <SiExpress />,
-  MongoDB: <SiMongodb />,
-  PostgreSQL: <SiPostgresql />,
-  Supabase: <SiSupabase />,
-  Prisma: <SiPrisma />,
-  Git: <SiGit />,
-  GitHub: <SiGithub />,
-  'AI API Integration': <BrainCircuit />,
+type TechLogo = {
+  icon: ReactNode
+  color: string
+}
+
+const logoMap: Record<string, TechLogo> = {
+  HTML5: { icon: <SiHtml5 />, color: '#E34F26' },
+  CSS3: { icon: <SiCss />, color: '#1572B6' },
+  JavaScript: { icon: <SiJavascript />, color: '#F7DF1E' },
+  TypeScript: { icon: <SiTypescript />, color: '#3178C6' },
+  'React.js': { icon: <SiReact />, color: '#61DAFB' },
+  'Next.js': { icon: <SiNextdotjs />, color: '#FFFFFF' },
+  'Node.js': { icon: <SiNodedotjs />, color: '#5FA04E' },
+  'Express.js': { icon: <SiExpress />, color: '#E6E6E9' },
+  MongoDB: { icon: <SiMongodb />, color: '#47A248' },
+  PostgreSQL: { icon: <SiPostgresql />, color: '#4169E1' },
+  Supabase: { icon: <SiSupabase />, color: '#3FCF8E' },
+  Prisma: { icon: <SiPrisma />, color: '#E4E4E7' },
+  Git: { icon: <SiGit />, color: '#F05032' },
+  GitHub: { icon: <SiGithub />, color: '#FFFFFF' },
+  'AI API Integration': { icon: <BrainCircuit />, color: '#FF7A1A' },
 }
 
 type TechMarqueeProps = {
@@ -41,19 +46,23 @@ type TechMarqueeProps = {
   className?: string
 }
 
-export function TechMarquee({ items, speed = 48, className = '' }: TechMarqueeProps) {
+export function TechMarquee({ items, speed = 26, className = '' }: TechMarqueeProps) {
   const style = { '--marquee-duration': `${speed}s` } as CSSProperties
 
   const group = (duplicate: boolean) => (
     <div className="marquee__group" aria-hidden={duplicate ? 'true' : undefined}>
-      {items.map((item) => (
-        <span className="tech-logo" key={item}>
-          <span className="tech-logo__icon" aria-hidden="true">
-            {logoMap[item] ?? <BrainCircuit />}
+      {items.map((item) => {
+        const tech = logoMap[item]
+        const tileStyle = { '--tech-color': tech?.color ?? '#FF7A1A' } as CSSProperties
+
+        return (
+          <span className="tech-tile" key={item} title={item} style={tileStyle}>
+            <span className="tech-tile__icon" aria-hidden="true">
+              {tech?.icon ?? <BrainCircuit />}
+            </span>
           </span>
-          <span className="tech-logo__name">{item}</span>
-        </span>
-      ))}
+        )
+      })}
     </div>
   )
 

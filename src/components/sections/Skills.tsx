@@ -20,6 +20,10 @@ export function Skills() {
           description="A practical, modern toolkit for turning ideas into full stack products, from the first component to the final deployment."
         />
 
+        <Reveal className="skills__marquee-wrap" y={18}>
+          <TechMarquee items={skillMarquee} speed={26} className="skills__marquee" />
+        </Reveal>
+
         <div className="skills__grid">
           {skillGroups.map((group, index) => {
             const Icon = group.icon
@@ -60,10 +64,6 @@ export function Skills() {
           })}
         </div>
       </div>
-
-      <Reveal className="skills__marquee-wrap" y={18}>
-        <TechMarquee items={skillMarquee} speed={48} className="skills__marquee" />
-      </Reveal>
     </section>
   )
 }

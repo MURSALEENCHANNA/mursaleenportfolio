@@ -30,7 +30,7 @@ Immediately below the hero, a full-width infinite marquee shows “Full Stack De
 ### Skills (section `#skills`, index 02)
 - Heading: **“The stack behind the *work*.”**
 - A 3-column card grid (with wide cards spanning) of four spotlight cards: **Frontend** (HTML5, CSS3, JavaScript, TypeScript, React.js, Next.js), **Backend & AI** (Node.js, Express.js, AI API Integration), **Data & ORM** (MongoDB, PostgreSQL, Supabase, Prisma), **Workflow** (Git, GitHub). Each card has a line icon, index number, short copy, and skill pills with orange dots.
-- Below the grid, an infinite marquee shows all 15 technologies using their official brand marks (via `react-icons` / Simple Icons) paired with small uppercase names, presented in a restrained monochrome treatment so the logos read as craft rather than decoration.
+- Below the heading, an infinite strip of dark rounded tiles scrolls continuously from right to left, each holding an official colored brand mark for the 15 technologies (with the name on hover). The strip has softly faded edges, pauses on hover, and sits above the skill cards like a "technologies" band.
 
 ### Experience (section `#experience`, index 03)
 - Heading: **“Where the learning became *real*.”**

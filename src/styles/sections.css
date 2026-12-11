@@ -699,39 +699,55 @@
 }
 
 .skills__marquee-wrap {
-  margin-top: clamp(46px, 6vw, 70px);
-  padding: 20px 0;
-  border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
+  margin: 0 0 clamp(26px, 3vw, 36px);
+  padding: clamp(12px, 1.6vw, 16px);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: linear-gradient(180deg, rgba(24, 24, 27, 0.62), rgba(13, 13, 15, 0.5));
+  overflow: hidden;
+}
+
+.skills__marquee {
+  mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+}
+
+.skills__marquee .marquee__track {
+  gap: 10px;
 }
 
 .skills__marquee .marquee__group {
-  gap: clamp(30px, 3.6vw, 52px);
-  padding-right: clamp(30px, 3.6vw, 52px);
-}
-
-.tech-logo {
-  display: inline-flex;
-  align-items: center;
   gap: 10px;
-  color: var(--muted);
+  padding-right: 10px;
 }
 
-.tech-logo__icon {
+.tech-tile {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  border: 1px solid rgba(255, 255, 255, 0.075);
+  border-radius: 13px;
+  background: linear-gradient(160deg, #1c1c20, #121214);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.045);
+  color: var(--tech-color, #fff);
+  transition:
+    border-color 0.3s ease,
+    background 0.3s ease,
+    transform 0.35s var(--ease-out);
+}
+
+.tech-tile__icon {
   display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 20px;
-  color: var(--text-soft);
+  font-size: 23px;
+  filter: drop-shadow(0 0 9px color-mix(in srgb, var(--tech-color, #fff) 32%, transparent));
 }
 
-.tech-logo__name {
-  font-family: var(--font-mono);
-  font-size: 9px;
-  font-weight: 500;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  white-space: nowrap;
+.tech-tile:hover {
+  border-color: rgba(255, 255, 255, 0.18);
+  background: linear-gradient(160deg, #232328, #16161a);
+  transform: translateY(-2px);
 }
 
 /* ---------- Experience ---------- */
@@ -1959,6 +1975,21 @@ a.contact__info-item:hover strong {
     flex-direction: column;
     gap: 14px;
   }
+
+  .skills__marquee-wrap {
+    padding: 10px;
+    border-radius: 16px;
+  }
+
+  .tech-tile {
+    width: 42px;
+    height: 42px;
+    border-radius: 11px;
+  }
+
+  .tech-tile__icon {
+    font-size: 20px;
+  }
 }
 
 @media (max-width: 560px) {
@@ -1993,6 +2024,16 @@ a.contact__info-item:hover strong {
 
   .hero__ghost {
     font-size: 17rem;
+  }
+
+  .tech-tile {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+  }
+
+  .tech-tile__icon {
+    font-size: 18px;
   }
 
   .about__statement {
