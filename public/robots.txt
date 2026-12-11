@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Sitemap intentionally omitted until a production domain is assigned.
