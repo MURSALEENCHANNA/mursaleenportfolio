@@ -1,6 +1,6 @@
 # Muhammad Mursaleen - Portfolio
 
-A dark, animated portfolio for **Muhammad Mursaleen**, Full Stack Developer and Computer Science student at Superior University Lahore.
+A dark, animated portfolio for **Muhammad Mursaleen**, Full Stack Developer.
 
 Built with React 19, TypeScript, Vite, Framer Motion, GSAP (ScrollTrigger) and Lenis.
 
@@ -16,7 +16,7 @@ npm run preview  # preview the production build
 ## What's inside
 
 - Animated hero with the supplied portrait in a clean, static frame (no floating chips or hover motion)
-- About, technical skills, experience, featured projects, education, interests and contact sections
+- About, technical skills, experience, featured projects, certifications, interests and contact sections
 - Custom CSS/SVG project previews (no stock screenshots)
 - Scroll-driven reveals, text reveals, magnetic buttons, spotlight cards and a moving colored tech-logo strip
 - Smooth scrolling with Lenis, respecting `prefers-reduced-motion`
@@ -25,7 +25,7 @@ npm run preview  # preview the production build
 
 ## Editing content
 
-All copy, links, skills, projects, education and interests live in:
+All copy, links, skills, projects, certifications and interests live in:
 
 ```
 src/data/portfolio.ts
@@ -41,14 +41,14 @@ Contact details, social URLs and the footer tagline are also defined in `portfol
 src/
   components/
     layout/    navbar, footer, preloader, ticker, cursor, chrome
-    sections/  hero, about, skills, experience, projects, education, interests, contact
+    sections/  hero, about, skills, experience, projects, certifications, interests, contact
     projects/  the CSS/SVG project mockups
     ui/        reusable reveal, marquee, spotlight, magnetic, icons
   data/        portfolio content
-  hooks/       active section, smooth scroll, local time
+  hooks/       active section, smooth scroll
   lib/         Lenis helpers
   styles/      base, layout, sections, projects
-public/        profile photo, favicon, robots.txt
+public/        profile photo, navbar avatar, favicon, robots.txt
 ```
 
 ## Deployment

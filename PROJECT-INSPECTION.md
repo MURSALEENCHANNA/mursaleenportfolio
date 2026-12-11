@@ -2,7 +2,7 @@
 
 ## 1. What this project is
 
-A single-page, fully animated **personal portfolio website** for **Muhammad Mursaleen**, a Full Stack Developer and BS Computer Science student at Superior University Lahore. It is a static front-end React application (no backend, no database, no CMS) built to present his profile, skills, internship, projects, education, interests and contact details. The design direction is a premium dark theme with an orange accent, editorial typography, subtle 3D depth, and motion used to guide attention rather than decorate randomly.
+A single-page, fully animated **personal portfolio website** for **Muhammad Mursaleen**, a Full Stack Developer. It is a static front-end React application (no backend, no database, no CMS) built to present his profile, skills, internship, projects, certifications, interests and contact details. The design direction is a premium dark theme with an orange accent, editorial typography, subtle 3D depth, and motion used to guide attention rather than decorate randomly.
 
 The site is one continuous scroll with seven content sections plus a hero and footer, a fixed glass navigation bar, a page-loading animation, smooth scrolling, scroll-triggered reveals, and interactive cards.
 
@@ -15,7 +15,7 @@ On first load, a full-screen dark preloader appears with a subtle grid, a warm o
 
 ### Hero (section `#home`)
 - Dark `#09090B` background with a faint 74×74px grid that fades out radially, two warm orange blurred orbs, and a huge outlined “MM” watermark (GSAP parallax).
-- Left column: eyebrow line “MUHAMMAD MURSALEEN - FULL STACK DEVELOPER” in tiny uppercase mono type; the big headline **“Turning Ideas Into Powerful Digital Experiences.”** with “Powerful” in italic orange serif; the exact description “I’m a Computer Science student and Full Stack Developer passionate about building modern web applications, solving real-world problems, and exploring emerging technologies.”; two buttons - an orange pill **“Explore My Work”** and a ghost/outline **“Let’s Connect”**; then GitHub, LinkedIn and email icons plus “Layyah, Punjab, PK”.
+- Left column: eyebrow line “MUHAMMAD MURSALEEN - FULL STACK DEVELOPER” in tiny uppercase mono type; the big headline **“Turning Ideas Into Powerful Digital Experiences.”** with “Powerful” in italic orange serif; the exact description “I’m a Full Stack Developer passionate about building modern web applications, solving real-world problems, and exploring emerging technologies.”; two buttons - an orange pill **“Explore My Work”** and a ghost/outline **“Let’s Connect”**; then GitHub, LinkedIn, WhatsApp and email icons plus “Layyah, Punjab, PK”.
 - Right column: the supplied portrait photo in a clean, static rounded frame with a soft orange edge, four corner brackets and a caption bar (“Muhammad Mursaleen / Full Stack Developer”). The portrait is deliberately motionless and uncluttered: no floating chips, no rotating badge and no hover zoom, so the photo stays professional and the focus stays on the person.
 - Bottom strip: “Scroll to explore” with an animated line and down arrow, “Portfolio 2026”, and “Full Stack Developer”.
 
@@ -25,7 +25,7 @@ Immediately below the hero, a full-width infinite marquee shows “Full Stack De
 ### About (section `#about`, index 01)
 - Heading: **“A developer shaped by curiosity and the details.”**
 - Two-column layout. Left: “✳ BASED IN LAYYAH, PUNJAB”, the motto “Build with intent. Stay *curious*.”, a large italic serif signature “Mursaleen.”, a thin rule, and “Full Stack Developer · Portfolio 2026”.
-- Right: the statement “I’m a Computer Science student at Superior University Lahore, currently in my 5th semester. I enjoy building modern web applications and continuously improving my development skills.” Each word animates up through a mask. Below it: “I have completed a 3-month Full Stack Developer internship at Musketeers Tech.” Then three fact rows with icons - Education (BS Computer Science, Superior University Lahore · 5th Semester), Experience (Full Stack Developer Intern, Musketeers Tech · 3 Months · Completed), and Focus (Modern web applications · Full stack development · Real-world products), each numbered 01–03.
+- Right: the statement “I’m a Full Stack Developer focused on building modern web applications that solve real problems. I care about clean interfaces, reliable backends and the details that make a product feel effortless.” Each word animates up through a mask. Below it: “I have completed a one-year Full Stack Developer internship at Musketeers Tech.” Then three fact rows with icons - Certifications (freeCodeCamp · Responsive Web Design · Front-End Libraries), Experience (Full Stack Developer Intern, Musketeers Tech · 1 Year · Completed), and Focus (Modern web applications · Full stack development · Real-world products), each numbered 01–03.
 
 ### Skills (section `#skills`, index 02)
 - Heading: **“The stack behind the *work*.”**
@@ -34,7 +34,7 @@ Immediately below the hero, a full-width infinite marquee shows “Full Stack De
 
 ### Experience (section `#experience`, index 03)
 - Heading: **“Where the learning became *real*.”**
-- One large horizontal panel with a warm glow, an “INTERNSHIP · COMPLETED” label, a “Completed” badge with a check, the Musketeers Tech orange “M” mark, the role **“Full Stack Developer Intern”**, the description “Completed a three-month full stack development internship at Musketeers Tech, gaining hands-on experience across modern web application development.”, three checked chips (Full Stack, Web Development, Modern Applications), and a right-side “Duration / 3 Months / Completed” block with a giant outlined “01” in the background.
+- One large horizontal panel with a warm glow, an “INTERNSHIP · COMPLETED” label, a “Completed” badge with a check, the Musketeers Tech orange “M” mark, the role **“Full Stack Developer Intern”**, the description “Completed a one-year full stack development internship at Musketeers Tech, gaining hands-on experience across modern web application development.”, three checked chips (Full Stack, Web Development, Modern Applications), and a right-side “Duration / 1 Year / Completed” block with a giant outlined “01” in the background.
 
 ### Featured Projects (section `#work`, index 04)
 - Heading: **“Projects built to solve *real problems*.”** and the description “Three full stack builds, each focused on a different corner of the web - commerce, community and management.”
@@ -44,10 +44,12 @@ Immediately below the hero, a full-width infinite marquee shows “Full Stack De
   3. **HostelERP** - Management · ERP System, lime-green accent. Mockup: an admin dashboard with sidebar, occupancy 86%, 24 rooms, 312 students, a donut chart, a weekly check-ins bar chart, and a room/assignment/status table. Features: Student management, Administrative tools, Hostel operations. Tech: React.js, Node.js, PostgreSQL, Prisma.
 - Each card shows features with checkmarks, tech pills, a “View on GitHub” link, a “0X / 03” counter, and follows the cursor with a soft spotlight. Below the list: “More code, experiments and repositories live on my GitHub.” and an “Explore GitHub” button.
 
-### Education (section `#education`, index 05)
-- Heading: **“Foundations in *computer science*.”**
-- Main card: “Currently pursuing”, period **2024 – 2028 (Expected)**, “Bachelor of Science”, **“Computer *Science*”**, Superior University Lahore, 5th Semester, Lahore Pakistan.
-- Two stat cards: “Current semester / 05 / 5th Semester” with eight dots (five filled) and “Expected graduation in 2028”; and “Academic performance / CGPA” with an animated circular ring showing **3.6 / 4.0**.
+### Certifications (section `#certifications`, index 05)
+- Heading: **“Training that sharpens the *craft*.”**
+- Two spotlight cards, each with the freeCodeCamp logo, issuer label, course title, short description, topic pills and a “View course” link:
+  1. **Responsive Web Design** - HTML5, CSS3, Flexbox, CSS Grid and accessible, mobile-first layouts.
+  2. **Front-End Development Libraries** - React, Redux, component architecture and state management.
+- A closing note card: “Always learning. Currently deepening my TypeScript, Next.js and AI API skills through real product work.”
 
 ### Personal Interests (section `#interests`, index 06)
 - Heading: **“What keeps me *curious*.”**
@@ -60,18 +62,18 @@ Immediately below the hero, a full-width infinite marquee shows “Full Stack De
 - A large panel with a grid background, orange glow, and a star/asterisk line motif.
 - Heading: **“Have an idea? Let’s *build it*.”** with the copy “Whether it’s a product, a collaboration or a conversation about building something meaningful on the web - my inbox is open.”
 - Large email link `mursaleenchanna1@gmail.com` plus a **“Copy email”** button that switches to “Copied” with a check animation (clipboard API with fallback).
-- Four info cells: Phone `+92 323 3625832`, Location “Layyah, Punjab, Pakistan”, Email, and live Local time in PKT (updates every 30 seconds).
-- Bottom: “Find me online” with GitHub and LinkedIn links, plus a “Based in Layyah, Pakistan” availability dot.
+- Three info cells: WhatsApp `+92 323 3625832` (opens `wa.me`), Location “Layyah, Punjab, Pakistan”, and Email.
+- Bottom: “Find me online” with GitHub, LinkedIn and WhatsApp links, plus a “Based in Layyah, Pakistan” availability dot.
 
 ### Footer
-- Three columns: brand “m. Muhammad Mursaleen / Full Stack Developer” with the tagline **“Designed & Built with Passion.”**; a “Navigate” link grid (About, Skills, Experience, Work, Education, Contact); and “Connect” with the email and social icons.
+- Three columns: brand “m. Muhammad Mursaleen / Full Stack Developer” with the tagline **“Designed & Built with Passion.”**; a “Navigate” link grid (About, Skills, Experience, Work, Certifications, Contact); and “Connect” with the email and GitHub, LinkedIn, WhatsApp and email icons.
 - Bottom line: “© 2026 Muhammad Mursaleen. All rights reserved.”, role, and a “Back to top” button.
 - A giant outlined word **“MURSALEEN”** fills the bottom, fading downward.
 
 ### Persistent chrome
-- Fixed top bar: monogram, name, nav links with an animated active pill, and a “Let’s talk ↗” CTA. It is transparent at the top and becomes dark glass with blur/saturation after scrolling.
+- Fixed top bar: circular portrait avatar, name, nav links with an animated active pill, and a “Let’s talk ↗” CTA. It is transparent at the top and becomes dark glass with blur/saturation after scrolling.
 - Thin orange scroll-progress bar across the very top.
-- Fixed left side rail with “Follow”, GitHub/LinkedIn icons and a vertical line (desktop).
+- Fixed left side rail with “Follow”, GitHub/LinkedIn/WhatsApp icons and a vertical line (desktop).
 - A soft orange cursor glow follows the pointer (fine-pointer devices only).
 - A subtle film-grain overlay across the page.
 - Back-to-top button appears after 700px.
@@ -87,9 +89,9 @@ Immediately below the hero, a full-width infinite marquee shows “Full Stack De
 | **CSS3** | All styling is hand-written CSS (4 files, ~4,656 lines): custom properties, Grid, Flexbox, `clamp()`, gradients, masks, backdrop-filter, container queries, keyframes. |
 | **HTML5** | `index.html` shell, SEO meta tags, JSON-LD, noscript fallback. |
 | **JSON** | `package.json`, tsconfig, JSON-LD structured data. |
-| **SVG** | Favicon, custom GitHub/LinkedIn icons, technology brand marks via `react-icons`, motif graphics, grain texture. |
+| **SVG** | Favicon, GitHub/LinkedIn/WhatsApp brand marks via `react-icons`, technology brand marks, motif graphics, grain texture. |
 
-There is **no Tailwind CSS, no Bootstrap, no component library and no CSS-in-JS**. The UI is custom CSS. Interface icons are Lucide (SVG); technology logos in the skills marquee come from `react-icons` (Simple Icons set), and the GitHub/LinkedIn brand marks are small hand-built SVGs.
+There is **no Tailwind CSS, no Bootstrap, no component library and no CSS-in-JS**. The UI is custom CSS. Interface icons are Lucide (SVG); technology logos and the GitHub, LinkedIn and WhatsApp brand marks come from `react-icons` (Simple Icons and Font Awesome sets).
 
 ---
 
@@ -106,7 +108,7 @@ There is **no Tailwind CSS, no Bootstrap, no component library and no CSS-in-JS*
 | **GSAP** | 3.15.1 | ScrollTrigger-based parallax (hero watermark) and section rule drawing |
 | **Lenis** | 1.3.30 | Smooth scrolling, synced to GSAP’s ticker and ScrollTrigger |
 | **Lucide React** | 1.89.0 | Line icon set |
-| **react-icons** | 5.7.0 | Official technology brand marks (Simple Icons) for the skills marquee |
+| **react-icons** | 5.7.0 | Official technology brand marks (Simple Icons) for the skills marquee, plus GitHub, LinkedIn and WhatsApp social marks |
 | **@fontsource-variable/inter** | 5.3.1 | Self-hosted Inter variable font |
 | **@fontsource/instrument-serif** | 5.3.1 | Self-hosted Instrument Serif (regular + italic) |
 | **@types/react / @types/react-dom / @types/node** | latest | TypeScript types |
@@ -124,7 +126,8 @@ mursaleen-portfolio/
 ├─ vite.config.ts              → React plugin, ES2020 build, Lightning CSS, chunk splitting
 ├─ tsconfig.json / tsconfig.app.json / tsconfig.node.json
 ├─ public/
-│  ├─ profile.jpg              → portrait (525×665)
+│  ├─ profile.jpg              → portrait (1000×1268)
+│  ├─ avatar.jpg               → circular navbar avatar crop (200×200)
 │  ├─ favicon.svg              → “M” monogram with orange dot
 │  └─ robots.txt
 └─ src/
@@ -134,21 +137,20 @@ mursaleen-portfolio/
    ├─ assets/profile.jpg
    ├─ hooks/
    │  ├─ useSmoothScroll.ts    → Lenis + GSAP ticker integration
-   │  ├─ useActiveSection.ts   → IntersectionObserver for nav highlighting
-   │  └─ useLocalTime.ts       → Asia/Karachi live clock
+   │  └─ useActiveSection.ts   → IntersectionObserver for nav highlighting
    ├─ lib/scroll.ts            → Lenis singleton, scrollToSection, scrollToTop
    ├─ components/
    │  ├─ layout/               → Preloader, Navbar, Footer, Ticker, SideRail,
    │  │                          ScrollProgress, CursorGlow, BackToTop, GsapEffects
    │  ├─ sections/             → Hero, About, Skills, Experience, Projects,
-   │  │                          Education, Interests, Contact
+   │  │                          Certifications, Interests, Contact
    │  ├─ projects/             → ProjectMockups (POS / community / ERP UI)
    │  └─ ui/                   → Reveal, TextReveal, SectionHeading, SpotlightCard,
    │                              Magnetic, Marquee, SocialLinks, BrandIcons
    └─ styles/
       ├─ base.css              → design tokens, reset, typography, buttons, primitives
       ├─ layout.css            → preloader, nav, chrome, ticker, footer
-      ├─ sections.css          → hero, about, skills, experience, education, interests, contact
+      ├─ sections.css          → hero, about, skills, experience, certifications, interests, contact
       └─ projects.css          → project cards + all three mockups
 ```
 
@@ -219,7 +221,7 @@ Per-project accents: Metro Mart `#FF7A1A`, CampusBuzz `#67C8FF`, HostelERP `#B7E
 10. **Cursor glow:** spring-following radial light, desktop only.
 11. **Spotlight hover:** pointer-based radial highlight on cards.
 12. **Marquees:** duplicated track, CSS translate loop; hero ticker and skills strip.
-13. **CGPA ring:** SVG stroke-dashoffset animates to 3.6/4.0 in view.
+13. **Skills strip:** continuous colored-logo marquee that pauses on hover and calms down for reduced motion.
 14. **Copy email:** icon/text swap with AnimatePresence.
 15. **Back to top:** fade/scale in after 700px, Lenis-powered scroll.
 
@@ -231,10 +233,10 @@ Per-project accents: Metro Mart `#FF7A1A`, CampusBuzz `#67C8FF`, HostelERP `#B7E
 
 - **Desktop (>1024px):** two-column hero, 3-column skills grid, alternating project rows, 3-column footer, side rail visible.
 - **≤1120px:** tighter hero/about columns; contact info becomes 2×2.
-- **≤1024px:** hero stacks to one column; project cards stack (mockup above content); education/contact adjustments.
+- **≤1024px:** hero stacks to one column; project cards stack (mockup above content); certifications/contact adjustments.
 - **≤920px:** desktop nav hidden, hamburger + full-screen mobile menu; side rail hidden.
 - **≤768px:** skills and contact grids collapse further; project feature lists wrap; footer stacks.
-- **≤560/520px:** single-column skills, contact info, education stats; mockups simplify via **container queries** (`@container (max-width: 430px)` and `330px`).
+- **≤560/520px:** single-column skills, contact info and certification cards; mockups simplify via **container queries** (`@container (max-width: 430px)` and `330px`).
 - **≤400px:** final micro-adjustments.
 - Touch devices: cursor glow and pointer-only effects disabled; tap targets remain full-size.
 
@@ -258,9 +260,9 @@ Per-project accents: Metro Mart `#FF7A1A`, CampusBuzz `#67C8FF`, HostelERP `#B7E
 
 - Title: “Muhammad Mursaleen - Full Stack Developer”.
 - Meta description, keywords, author, `robots: index, follow`, theme color `#09090B`, dark color scheme.
-- Open Graph (`profile` type, title, description, image `profile.jpg` 525×665, alt, locale, first/last name).
+- Open Graph (`profile` type, title, description, image `profile.jpg` 1000×1268, alt, locale, first/last name).
 - Twitter card (`summary`) with title, description and image.
-- **Person JSON-LD** with name, job title, email, phone, location, university, GitHub/LinkedIn `sameAs`, and all 15 known skills.
+- **Person JSON-LD** with name, job title, email, phone, location, GitHub/LinkedIn `sameAs`, and all 15 known skills.
 - SVG favicon, Apple touch icon, profile image `preload` with high fetch priority.
 - `robots.txt` allows all crawling; sitemap intentionally omitted until a production domain exists.
 - `noscript` fallback with name, role and email.
@@ -292,11 +294,11 @@ Production build (Vite 8 / Rolldown) with vendor code-splitting:
 ## 13. Content facts shown on the site
 
 - **Name:** Muhammad Mursaleen - Full Stack Developer.
-- **Location:** Layyah, Punjab, Pakistan (live local time shown in PKT).
-- **Email:** mursaleenchanna1@gmail.com · **Phone:** +92 323 3625832.
+- **Location:** Layyah, Punjab, Pakistan.
+- **Email:** mursaleenchanna1@gmail.com · **WhatsApp:** +92 323 3625832.
 - **GitHub:** github.com/MURSALEENCHANNA · **LinkedIn:** linkedin.com/in/muhammad-mursaleen-a2bb89374.
-- **Education:** BS Computer Science, Superior University Lahore, 2024–2028 (expected), 5th semester, CGPA 3.6/4.0.
-- **Experience:** Full Stack Developer Intern at Musketeers Tech, 3 months, completed.
+- **Certifications:** freeCodeCamp - Responsive Web Design and Front-End Development Libraries.
+- **Experience:** Full Stack Developer Intern at Musketeers Tech, 1 year, completed.
 - **Skills:** HTML5, CSS3, JavaScript, TypeScript, React.js, Next.js, Node.js, Express.js, MongoDB, PostgreSQL, Supabase, Prisma, Git, GitHub, AI API Integration.
 - **Projects:** Metro Mart (retail POS), CampusBuzz (student community platform), HostelERP (hostel management/ERP).
 - **Interests:** Reading Books, Watching Podcasts, Playing Chess.
@@ -313,7 +315,7 @@ npm run build    # tsc -b && vite build → static dist/
 npm run preview  # serve the production build
 ```
 
-All editable content (copy, links, projects, skills, education, interests, tagline) is centralized in `src/data/portfolio.ts`.
+All editable content (copy, links, projects, skills, certifications, interests, tagline) is centralized in `src/data/portfolio.ts`.
 
 ---
 
@@ -322,5 +324,5 @@ All editable content (copy, links, projects, skills, education, interests, tagli
 - The **project technology stacks were inferred** (they were not supplied): Metro Mart → React/Node/Express/MongoDB; CampusBuzz → Next.js/TypeScript/Supabase/Prisma; HostelERP → React/Node/PostgreSQL/Prisma. They can be edited in one place.
 - Project “View on GitHub” links point to the GitHub profile because individual repository URLs were not provided.
 - Project previews are **original CSS/SVG mockups**, not screenshots or stock images.
-- There is no contact form/backend; contact is handled with `mailto:` and `tel:` links, plus copy-to-clipboard.
+- There is no contact form/backend; contact is handled with `mailto:`, WhatsApp (`wa.me`) and copy-to-clipboard.
 - The site has no fabricated testimonials, statistics or employers.

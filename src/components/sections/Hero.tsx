@@ -114,8 +114,8 @@ export function Hero({ ready }: HeroProps) {
                   <img
                     src="/profile.jpg"
                     alt="Portrait of Muhammad Mursaleen"
-                    width="525"
-                    height="665"
+                    width="1000"
+                    height="1268"
                     fetchPriority="high"
                     decoding="async"
                   />

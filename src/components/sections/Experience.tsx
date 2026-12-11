@@ -67,8 +67,8 @@ export function Experience() {
             <div className="experience__side">
               <span className="experience__side-label">Duration</span>
               <div className="experience__duration">
-                <strong>3</strong>
-                <span>Months</span>
+                <strong>{experience.durationValue}</strong>
+                <span>{experience.durationUnit}</span>
               </div>
               <span className="experience__side-note">Completed</span>
             </div>

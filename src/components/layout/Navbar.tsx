@@ -90,9 +90,8 @@ export function Navbar({ ready }: NavbarProps) {
               navigate('home')
             }}
           >
-            <span className="brand__mark" aria-hidden="true">
-              <span>m</span>
-              <i>.</i>
+            <span className="brand__avatar" aria-hidden="true">
+              <img src="/avatar.jpg" alt="" width="200" height="200" decoding="async" />
             </span>
             <span className="brand__name">
               Mursaleen

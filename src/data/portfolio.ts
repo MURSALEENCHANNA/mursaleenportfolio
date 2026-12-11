@@ -3,7 +3,6 @@ import {
   Code2,
   Crown,
   Database,
-  GraduationCap,
   Mic,
   Server,
   WandSparkles,
@@ -17,12 +16,11 @@ export const profile = {
   role: 'Full Stack Developer',
   headline: 'Turning Ideas Into Powerful Digital Experiences.',
   description:
-    "I'm a Computer Science student and Full Stack Developer passionate about building modern web applications, solving real-world problems, and exploring emerging technologies.",
+    "I'm a Full Stack Developer passionate about building modern web applications, solving real-world problems, and exploring emerging technologies.",
   email: 'mursaleenchanna1@gmail.com',
   phone: '+92 323 3625832',
-  phoneHref: '+923233625832',
+  whatsapp: 'https://wa.me/923233625832',
   location: 'Layyah, Punjab, Pakistan',
-  university: 'Superior University Lahore',
   github: 'https://github.com/MURSALEENCHANNA',
   linkedin: 'https://www.linkedin.com/in/muhammad-mursaleen-a2bb89374/',
   tagline: 'Designed & Built with Passion.',
@@ -38,7 +36,7 @@ export const navItems: NavItem[] = [
   { id: 'skills', label: 'Skills' },
   { id: 'experience', label: 'Experience' },
   { id: 'work', label: 'Work' },
-  { id: 'education', label: 'Education' },
+  { id: 'certifications', label: 'Certifications' },
   { id: 'contact', label: 'Contact' },
 ]
 
@@ -160,21 +158,43 @@ export const projects: Project[] = [
 export const experience = {
   role: 'Full Stack Developer Intern',
   company: 'Musketeers Tech',
-  duration: '3 Months',
+  duration: '1 Year',
+  durationValue: '1',
+  durationUnit: 'Year',
   status: 'Completed',
   description:
-    'Completed a three-month full stack development internship at Musketeers Tech, gaining hands-on experience across modern web application development.',
+    'Completed a one-year full stack development internship at Musketeers Tech, gaining hands-on experience across modern web application development.',
 }
 
-export const education = {
-  degree: 'BS Computer Science',
-  university: 'Superior University Lahore',
-  period: '2024 to 2028',
-  periodNote: 'Expected',
-  semester: '5th Semester',
-  cgpa: '3.6',
-  cgpaMax: '4.0',
+export type Certification = {
+  id: string
+  title: string
+  issuer: string
+  description: string
+  topics: string[]
+  url: string
 }
+
+export const certifications: Certification[] = [
+  {
+    id: 'responsive-web-design',
+    title: 'Responsive Web Design',
+    issuer: 'freeCodeCamp',
+    description:
+      'Hands-on training in semantic HTML, modern CSS, Flexbox, CSS Grid and accessible, mobile-first layouts.',
+    topics: ['HTML5', 'CSS3', 'Flexbox', 'CSS Grid', 'Accessibility'],
+    url: 'https://www.freecodecamp.org/learn/2022/responsive-web-design/',
+  },
+  {
+    id: 'front-end-development-libraries',
+    title: 'Front-End Development Libraries',
+    issuer: 'freeCodeCamp',
+    description:
+      'Component-driven front-end development with React and Redux, plus the patterns that keep larger interfaces maintainable.',
+    topics: ['React', 'Redux', 'Components', 'State management'],
+    url: 'https://www.freecodecamp.org/learn/front-end-development-libraries/',
+  },
+]
 
 export type Interest = {
   title: string
@@ -200,10 +220,9 @@ export const interests: Interest[] = [
   },
 ]
 
-export const educationIcon = GraduationCap
-
 export const socials = [
   { label: 'GitHub', href: profile.github, icon: 'github' as const },
   { label: 'LinkedIn', href: profile.linkedin, icon: 'linkedin' as const },
+  { label: 'WhatsApp', href: profile.whatsapp, icon: 'whatsapp' as const },
   { label: 'Email', href: `mailto:${profile.email}`, icon: 'mail' as const },
 ]

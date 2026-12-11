@@ -1,6 +1,6 @@
 import { Mail } from 'lucide-react'
 import { socials } from '../../data/portfolio'
-import { GithubIcon, LinkedinIcon } from './BrandIcons'
+import { GithubIcon, LinkedinIcon, WhatsappIcon } from './BrandIcons'
 
 type SocialLinksProps = {
   className?: string
@@ -25,6 +25,7 @@ export function SocialLinks({ className = '', showEmail = true }: SocialLinksPro
           >
             {social.icon === 'github' ? <GithubIcon size={17} /> : null}
             {social.icon === 'linkedin' ? <LinkedinIcon size={16} /> : null}
+            {social.icon === 'whatsapp' ? <WhatsappIcon size={17} /> : null}
             {social.icon === 'mail' ? <Mail size={17} aria-hidden="true" /> : null}
             <span className="sr-only">{social.label}</span>
           </a>

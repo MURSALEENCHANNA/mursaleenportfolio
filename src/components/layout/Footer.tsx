@@ -1,7 +1,7 @@
 import { ArrowUp } from 'lucide-react'
 import { navItems, profile } from '../../data/portfolio'
 import { scrollToSection, scrollToTop } from '../../lib/scroll'
-import { GithubIcon, LinkedinIcon } from '../ui/BrandIcons'
+import { GithubIcon, LinkedinIcon, WhatsappIcon } from '../ui/BrandIcons'
 import { Mail } from 'lucide-react'
 
 export function Footer() {
@@ -70,6 +70,14 @@ export function Footer() {
                 aria-label="LinkedIn profile"
               >
                 <LinkedinIcon size={16} />
+              </a>
+              <a
+                href={profile.whatsapp}
+                target="_blank"
+                rel="noreferrer noopener"
+                aria-label="Chat on WhatsApp"
+              >
+                <WhatsappIcon size={17} />
               </a>
               <a href={`mailto:${profile.email}`} aria-label="Send an email">
                 <Mail size={17} aria-hidden="true" />

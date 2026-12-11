@@ -10,8 +10,8 @@ import { ScrollProgress } from './components/layout/ScrollProgress'
 import { SideRail } from './components/layout/SideRail'
 import { Ticker } from './components/layout/Ticker'
 import { About } from './components/sections/About'
+import { Certifications } from './components/sections/Certifications'
 import { Contact } from './components/sections/Contact'
-import { Education } from './components/sections/Education'
 import { Experience } from './components/sections/Experience'
 import { Hero } from './components/sections/Hero'
 import { Interests } from './components/sections/Interests'
@@ -67,7 +67,7 @@ export default function App() {
         <Skills />
         <Experience />
         <Projects />
-        <Education />
+        <Certifications />
         <Interests />
         <Contact />
       </main>

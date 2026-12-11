@@ -188,7 +188,7 @@ function CampusBuzzMock() {
             <span className="campus__avatar">MM</span>
             <span>
               Muhammad M.
-              <small>CS · 5th semester</small>
+              <small>Full Stack Developer</small>
             </span>
           </div>
         </aside>

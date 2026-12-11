@@ -1,9 +1,8 @@
 import { AnimatePresence, motion } from 'framer-motion'
-import { ArrowUpRight, Check, Clock, Copy, Mail, MapPin, Phone } from 'lucide-react'
+import { ArrowUpRight, Check, Copy, Mail, MapPin } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import { profile } from '../../data/portfolio'
-import { useLocalTime } from '../../hooks/useLocalTime'
-import { GithubIcon, LinkedinIcon } from '../ui/BrandIcons'
+import { GithubIcon, LinkedinIcon, WhatsappIcon } from '../ui/BrandIcons'
 import { Reveal } from '../ui/Reveal'
 
 async function writeToClipboard(text: string) {
@@ -25,7 +24,6 @@ async function writeToClipboard(text: string) {
 
 export function Contact() {
   const [copied, setCopied] = useState(false)
-  const localTime = useLocalTime()
 
   useEffect(() => {
     if (!copied) return
@@ -125,12 +123,17 @@ export function Contact() {
               </div>
 
               <div className="contact__info">
-                <a className="contact__info-item" href={`tel:${profile.phoneHref}`}>
-                  <span className="contact__info-icon">
-                    <Phone size={17} aria-hidden="true" />
+                <a
+                  className="contact__info-item"
+                  href={profile.whatsapp}
+                  target="_blank"
+                  rel="noreferrer noopener"
+                >
+                  <span className="contact__info-icon contact__info-icon--whatsapp">
+                    <WhatsappIcon size={17} />
                   </span>
                   <span>
-                    <small>Phone</small>
+                    <small>WhatsApp</small>
                     <strong>{profile.phone}</strong>
                   </span>
                 </a>
@@ -154,16 +157,6 @@ export function Contact() {
                     <strong>{profile.email}</strong>
                   </span>
                 </a>
-
-                <div className="contact__info-item">
-                  <span className="contact__info-icon">
-                    <Clock size={17} aria-hidden="true" />
-                  </span>
-                  <span>
-                    <small>Local time</small>
-                    <strong>{localTime} PKT</strong>
-                  </span>
-                </div>
               </div>
 
               <div className="contact__bottom">
@@ -177,6 +170,11 @@ export function Contact() {
                   <a href={profile.linkedin} target="_blank" rel="noreferrer noopener">
                     <LinkedinIcon size={16} />
                     LinkedIn
+                    <ArrowUpRight size={13} aria-hidden="true" />
+                  </a>
+                  <a href={profile.whatsapp} target="_blank" rel="noreferrer noopener">
+                    <WhatsappIcon size={16} />
+                    WhatsApp
                     <ArrowUpRight size={13} aria-hidden="true" />
                   </a>
                 </div>

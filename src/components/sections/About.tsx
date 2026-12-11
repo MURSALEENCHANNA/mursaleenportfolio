@@ -1,4 +1,4 @@
-import { Asterisk, GraduationCap, Layers, Target } from 'lucide-react'
+import { Asterisk, Award, Layers, Target } from 'lucide-react'
 import { profile } from '../../data/portfolio'
 import { Reveal } from '../ui/Reveal'
 import { SectionHeading } from '../ui/SectionHeading'
@@ -6,15 +6,15 @@ import { TextReveal } from '../ui/TextReveal'
 
 const facts = [
   {
-    label: 'Education',
-    value: 'BS Computer Science',
-    meta: 'Superior University Lahore · 5th Semester',
-    icon: GraduationCap,
+    label: 'Certifications',
+    value: 'freeCodeCamp',
+    meta: 'Responsive Web Design · Front-End Libraries',
+    icon: Award,
   },
   {
     label: 'Experience',
     value: 'Full Stack Developer Intern',
-    meta: 'Musketeers Tech · 3 Months · Completed',
+    meta: 'Musketeers Tech · 1 Year · Completed',
     icon: Layers,
   },
   {
@@ -64,12 +64,12 @@ export function About() {
           <div className="about__body">
             <TextReveal
               className="about__statement"
-              text="I'm a Computer Science student at Superior University Lahore, currently in my 5th semester. I enjoy building modern web applications and continuously improving my development skills."
+              text="I'm a Full Stack Developer focused on building modern web applications that solve real problems. I care about clean interfaces, reliable backends and the details that make a product feel effortless."
             />
 
             <TextReveal
               className="about__statement about__statement--muted"
-              text="I have completed a 3-month Full Stack Developer internship at Musketeers Tech."
+              text="I have completed a one-year Full Stack Developer internship at Musketeers Tech."
               delay={0.1}
             />
 
