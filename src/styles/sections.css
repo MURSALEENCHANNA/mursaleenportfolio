@@ -712,10 +712,6 @@
   -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
 }
 
-.skills__marquee .marquee__track {
-  gap: 10px;
-}
-
 .skills__marquee .marquee__group {
   gap: 10px;
   padding-right: 10px;
